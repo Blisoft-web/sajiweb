@@ -2,7 +2,7 @@ const CONFIG = {
   NAMA_BRAND: "SajiWeb",
   TAGLINE_UTAMA: "Katalog usaha rapi, harga atur sendiri lewat Google Sheets.",
   URL_LOGO: "https://res.cloudinary.com/nj31ul1n/image/upload/v1798362841/92E719DA-5512-48FD-B213-5D2C2585ACC8.jpg",
-  URL_SHEETS_CSV: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQf04kdwpUrv4CdAR04Su4IGPaoMXuHEIpy3QeLwnhPW6u38lYWrosgxIzAAhdek8fehPpHShjoHLDy/pub?output=csv",
+  URL_SHEETS_CSV: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQf04kdwpUrv4CdAR04Su4lGPaoMXuHEIpy3QeLwnhPW6u38lYWrosgxIzAAhdek8fehPpHShjoHLDy/pub?gid=0&single=true&output=csv",
   URL_DOMAIN: "https://sajiweb.my.id",
   EMAIL_KONTAK: "halo@sajiweb.my.id",
   NOMOR_WHATSAPP: "6285119127163",
