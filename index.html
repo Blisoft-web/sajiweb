@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#F2F0EC" />
+
+  <title>SajiWeb — Katalog usaha rapi, harga atur sendiri lewat Google Sheets</title>
+  <meta name="description" content="SajiWeb merancang website katalog UMKM yang rapi di ponsel dengan harga dan stok yang Anda atur sendiri lewat Google Sheets. Mulai Rp 500.000 tahun pertama." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://sajiweb.my.id/" />
+
+  <link rel="icon" href="https://res.cloudinary.com/nj31ul1n/image/upload/v1798362841/92E719DA-5512-48FD-B213-5D2C2585ACC8.jpg" />
+  <link rel="apple-touch-icon" href="https://res.cloudinary.com/nj31ul1n/image/upload/v1798362841/92E719DA-5512-48FD-B213-5D2C2585ACC8.jpg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:site_name" content="SajiWeb" />
+  <meta property="og:title" content="SajiWeb — Katalog usaha rapi, harga atur sendiri lewat Google Sheets" />
+  <meta property="og:description" content="SajiWeb merancang website katalog UMKM yang rapi di ponsel dengan harga dan stok yang Anda atur sendiri lewat Google Sheets. Mulai Rp 500.000 tahun pertama." />
+  <meta property="og:url" content="https://sajiweb.my.id/" />
+  <meta property="og:image" content="https://res.cloudinary.com/nj31ul1n/image/upload/v1798362841/92E719DA-5512-48FD-B213-5D2C2585ACC8.jpg" />
+  <meta property="og:image:alt" content="Logo SajiWeb" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SajiWeb — Katalog usaha rapi, harga atur sendiri lewat Google Sheets" />
+  <meta name="twitter:description" content="SajiWeb merancang website katalog UMKM yang rapi di ponsel dengan harga dan stok yang Anda atur sendiri lewat Google Sheets. Mulai Rp 500.000 tahun pertama." />
+  <meta name="twitter:image" content="https://res.cloudinary.com/nj31ul1n/image/upload/v1798362841/92E719DA-5512-48FD-B213-5D2C2585ACC8.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://res.cloudinary.com" crossorigin />
+  <link rel="preconnect" href="https://docs.google.com" crossorigin />
+
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+    media="print"
+    onload="this.media='all'"
+  />
+  <noscript>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+    />
+  </noscript>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "SajiWeb",
+    "description": "SajiWeb merancang website katalog UMKM yang rapi di ponsel dengan harga dan stok yang Anda atur sendiri lewat Google Sheets. Mulai Rp 500.000 tahun pertama.",
+    "url": "https://sajiweb.my.id",
+    "logo": "https://res.cloudinary.com/nj31ul1n/image/upload/v1798362841/92E719DA-5512-48FD-B213-5D2C2585ACC8.jpg",
+    "image": "https://res.cloudinary.com/nj31ul1n/image/upload/v1798362841/92E719DA-5512-48FD-B213-5D2C2585ACC8.jpg",
+    "email": "halo@sajiweb.my.id",
+    "telephone": "+6285119127163",
+    "areaServed": {
+      "@type": "Country",
+      "name": "Indonesia"
+    },
+    "serviceType": "Pembuatan website katalog UMKM berbasis Google Sheets",
+    "offers": {
+      "@type": "Offer",
+      "name": "Paket Awal Katalog UMKM Tahun Pertama",
+      "price": "500000",
+      "priceCurrency": "IDR",
+      "availability": "https://schema.org/InStock",
+      "url": "https://sajiweb.my.id/#daftar-harga"
+    }
+  }
+  </script>
+
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#beranda" aria-label="SajiWeb, kembali ke atas">
+        <span class="brand-logo-wrap" data-brand-logo-wrap>
+          <img
+            class="brand-logo"
+            src="https://res.cloudinary.com/nj31ul1n/image/upload/v1798362841/92E719DA-5512-48FD-B213-5D2C2585ACC8.jpg"
+            alt="Logo SajiWeb"
+            width="36"
+            height="36"
+            decoding="async"
+            referrerpolicy="no-referrer"
+            data-brand-logo
+          />
+          <span class="brand-logo-fallback" aria-hidden="true">SW</span>
+        </span>
+        <span class="wordmark">SajiWeb<span class="wordmark-dot" aria-hidden="true">.</span></span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-panel"
+        aria-label="Buka menu navigasi"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="nav-panel" aria-label="Navigasi utama">
+        <a class="nav-link" href="#contoh-karya">Contoh Karya</a>
+        <a class="nav-link" href="#daftar-harga">Daftar Harga</a>
+        <a
+          class="btn btn-primary nav-cta"
+          id="nav-cta-wa"
+          href="https://wa.me/6285119127163?text=Halo%20SajiWeb%2C%20saya%20ingin%20menanyakan%20slot%20pengerjaan%20website%20katalog%20UMKM."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Tanya Slot Pengerjaan
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">KATALOG UMKM · GOOGLE SHEETS</p>
+          <h1 class="hero-title">Katalog usaha rapi, harga atur sendiri lewat Google Sheets.</h1>
+          <p class="hero-lead">
+            SajiWeb merancang website katalog yang ringan dibuka dari HP pelanggan. Saat harga berubah atau stok habis, cukup ubah satu baris di Google Sheets—tanpa menunggu admin.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contoh-karya">Lihat Contoh Karya</a>
+            <a class="text-link" href="#alur-kerja">Pelajari alur kerja <span aria-hidden="true">→</span></a>
+          </div>
+
+          <dl class="hero-meta">
+            <div class="hero-meta-item">
+              <dt>Paket awal</dt>
+              <dd><strong id="hero-price">Rp 500.000</strong> / thn ke-1</dd>
+            </div>
+            <div class="hero-meta-item">
+              <dt>Skema bayar</dt>
+              <dd>DP 50% · Lunas saat tayang</dd>
+            </div>
+            <div class="hero-meta-item">
+              <dt>Pengelolaan</dt>
+              <dd>Mandiri via Google Sheets</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-preview" aria-label="Pratinjau katalog ponsel dari Google Sheets">
+          <div class="phone-frame">
+            <div class="phone-topbar">
+              <span class="phone-domain" id="hero-phone-domain">katalog-usaha.my.id</span>
+              <span class="phone-live">
+                <span class="live-dot" aria-hidden="true"></span>
+                Sheets Live
+              </span>
+            </div>
+
+            <div class="phone-body">
+              <p class="phone-caption">3 item teratas di lembar katalog</p>
+              <ul class="phone-list" id="hero-preview-list" aria-label="Daftar pratinjau katalog">
+                <li class="phone-skeleton" aria-hidden="true"></li>
+                <li class="phone-skeleton" aria-hidden="true"></li>
+                <li class="phone-skeleton" aria-hidden="true"></li>
+              </ul>
+            </div>
+
+            <div class="phone-footer">
+              <p class="phone-sync" id="hero-preview-sync" aria-live="polite">Menghubungkan ke Google Sheets…</p>
+              <a
+                class="btn btn-primary phone-wa-btn"
+                id="hero-phone-wa"
+                href="https://wa.me/6285119127163?text=Halo%20SajiWeb%2C%20saya%20melihat%20pratinjau%20katalog%20dan%20ingin%20tanya%20lebih%20lanjut."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Pesan via WhatsApp
+              </a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="portfolio-section" id="contoh-karya" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <p class="section-kicker">Arsip terhubung Google Sheets</p>
+            <h2 id="portfolio-heading">Contoh Karya &amp; Katalog</h2>
+          </div>
+
+          <div class="sync-controls">
+            <p class="sync-status" id="sync-status" aria-live="polite">Memuat data katalog…</p>
+            <button type="button" class="btn btn-outline btn-sm" id="btn-reload">Muat ulang</button>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="filter-group" id="category-filters" role="group" aria-label="Filter kategori karya">
+            <button type="button" class="filter-chip is-active" data-category="all" aria-pressed="true">Semua</button>
+          </div>
+
+          <div class="search-wrap">
+            <label class="sr-only" for="search-input">Cari karya atau katalog</label>
+            <input
+              type="search"
+              id="search-input"
+              class="search-input"
+              placeholder="Cari nama usaha, kategori, atau deskripsi…"
+              autocomplete="off"
+              enterkeyhint="search"
+            />
+          </div>
+        </div>
+
+        <div class="work-list" id="portfolio-list" aria-live="polite">
+          <div class="work-skeleton-row" aria-hidden="true">
+            <div class="skeleton-box skeleton-media"></div>
+            <div class="skeleton-stack">
+              <div class="skeleton-box skeleton-line-short"></div>
+              <div class="skeleton-box skeleton-line-title"></div>
+              <div class="skeleton-box skeleton-line-body"></div>
+              <div class="skeleton-box skeleton-line-body"></div>
+            </div>
+          </div>
+          <div class="work-skeleton-row" aria-hidden="true">
+            <div class="skeleton-box skeleton-media"></div>
+            <div class="skeleton-stack">
+              <div class="skeleton-box skeleton-line-short"></div>
+              <div class="skeleton-box skeleton-line-title"></div>
+              <div class="skeleton-box skeleton-line-body"></div>
+              <div class="skeleton-box skeleton-line-body"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing-section" id="daftar-harga" aria-labelledby="pricing-heading">
+      <div class="container pricing-grid">
+        <div class="pricing-col">
+          <p class="section-kicker">Biaya jelas sejak awal</p>
+          <h2 id="pricing-heading">Satu paket awal untuk katalog siap pakai</h2>
+
+          <div class="price-display">
+            <span class="price-prefix">Mulai</span>
+            <strong class="price-amount" id="price-main">Rp 500.000</strong>
+            <span class="price-term">/ tahun pertama</span>
+          </div>
+
+          <p class="payment-note">
+            Skema pembayaran bertahap: <strong>DP 50% (<span id="price-dp">Rp 250.000</span>)</strong> saat pengerjaan dimulai dan <strong>pelunasan 50%</strong> saat katalog tayang.
+          </p>
+
+          <ul class="feature-list">
+            <li>Tata letak katalog ringan, nyaman dibuka dari ponsel maupun komputer.</li>
+            <li>Terhubung ke Google Sheets pribadi agar harga, foto, dan stok mudah Anda ganti sendiri.</li>
+            <li>Tombol pemesanan langsung menuju WhatsApp dengan teks pesanan otomatis.</li>
+            <li>Pendaftaran domain tahun pertama serta pengaturan hosting ringan siap pakai.</li>
+            <li>Struktur SEO dasar (<code>robots.txt</code>, <code>sitemap.xml</code>, metadata halaman).</li>
+            <li>Panduan ringkas memperbarui baris produk saat serah terima selesai.</li>
+          </ul>
+
+          <div class="callout-box">
+            <h3>Catatan perpanjangan tahun ke-2</h3>
+            <p>
+              Biaya tahun kedua mengikuti tarif perpanjangan domain yang Anda pilih. Domain <strong>.my.id</strong> umumnya memiliki biaya perpanjangan tahunan yang lebih rendah dan stabil, sedangkan ekstensi promo seperti <strong>.store</strong>, <strong>.shop</strong>, atau <strong>.online</strong> sering kali murah di tahun pertama tetapi jauh lebih mahal saat diperpanjang. Sebelum domain dibeli, kita pastikan dulu opsi ekstensi yang paling masuk akal untuk anggaran usaha Anda.
+            </p>
+          </div>
+        </div>
+
+        <div class="process-col">
+          <div class="workflow-block" id="alur-kerja">
+            <p class="section-kicker">Tahapan pengerjaan</p>
+            <h2>Alur kerja 3 langkah</h2>
+
+            <ol class="step-list">
+              <li class="step-item">
+                <span class="step-num">01</span>
+                <div class="step-copy">
+                  <h3>Kirim data &amp; DP 50%</h3>
+                  <p>Kirim daftar produk awal, foto, serta nama usaha lewat WhatsApp. DP 50% mengunci jadwal pengerjaan.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num">02</span>
+                <div class="step-copy">
+                  <h3>Penyusunan &amp; pratinjau</h3>
+                  <p>Halaman katalog dan lembar Google Sheets disusun lalu dikirim sebagai tautan pratinjau untuk Anda periksa.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num">03</span>
+                <div class="step-copy">
+                  <h3>Pelunasan &amp; tayang</h3>
+                  <p>Setelah tampilan sesuai, pelunasan 50% dilakukan, domain diaktifkan, dan akses Sheets diserahkan penuh.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div class="calc-card" aria-labelledby="calc-heading">
+            <p class="section-kicker">Simulasi sederhana</p>
+            <h3 id="calc-heading">Kalkulator cepat balik modal</h3>
+            <p class="calc-desc">Hitung perkiraan jumlah order yang dibutuhkan untuk menutup biaya tahun pertama.</p>
+
+            <label class="calc-label" for="profit-input">Laba bersih per order (Rp)</label>
+            <div class="calc-input-wrap">
+              <span class="calc-prefix" aria-hidden="true">Rp</span>
+              <input
+                type="number"
+                id="profit-input"
+                class="calc-input"
+                inputmode="numeric"
+                min="1000"
+                step="5000"
+                value="50000"
+                aria-describedby="calc-summary"
+              />
+            </div>
+
+            <div class="preset-group" id="preset-buttons" role="group" aria-label="Pilihan cepat laba bersih">
+              <button type="button" class="preset-btn" data-preset="25000" aria-pressed="false">Rp 25 rb</button>
+              <button type="button" class="preset-btn is-active" data-preset="50000" aria-pressed="true">Rp 50 rb</button>
+              <button type="button" class="preset-btn" data-preset="100000" aria-pressed="false">Rp 100 rb</button>
+              <button type="button" class="preset-btn" data-preset="250000" aria-pressed="false">Rp 250 rb</button>
+            </div>
+
+            <div class="calc-result" id="calc-summary" aria-live="polite">
+              <div class="calc-stat">
+                <span class="calc-stat-label">Target dalam 1 tahun</span>
+                <strong class="calc-stat-value" id="calc-orders-year">10 order</strong>
+              </div>
+              <div class="calc-stat">
+                <span class="calc-stat-label">Rata-rata per bulan</span>
+                <strong class="calc-stat-value" id="calc-orders-month">~0,8 order</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="consult-strip" aria-labelledby="consult-heading">
+      <div class="container consult-inner">
+        <div class="consult-copy">
+          <h2 id="consult-heading">Mau cek apakah katalog Google Sheets cocok untuk usaha Anda?</h2>
+          <p>Ceritakan jenis produk dan perkiraan jumlah item Anda. Diskusi awal gratis sebelum memutuskan memesan.</p>
+        </div>
+        <a
+          class="btn btn-primary consult-btn"
+          id="final-cta-wa"
+          href="https://wa.me/6285119127163?text=Halo%20SajiWeb%2C%20saya%20ingin%20berdiskusi%20apakah%20website%20katalog%20Google%20Sheets%20cocok%20untuk%20usaha%20saya."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Chat via WhatsApp
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="#beranda" aria-label="SajiWeb, kembali ke atas">
+          <span class="brand-logo-wrap brand-logo-wrap-dark" data-brand-logo-wrap>
+            <img
+              class="brand-logo"
+              src="https://res.cloudinary.com/nj31ul1n/image/upload/v1798362841/92E719DA-5512-48FD-B213-5D2C2585ACC8.jpg"
+              alt="Logo SajiWeb"
+              width="36"
+              height="36"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+              data-brand-logo
+            />
+            <span class="brand-logo-fallback" aria-hidden="true">SW</span>
+          </span>
+          <span class="wordmark wordmark-footer">SajiWeb<span class="wordmark-dot-footer" aria-hidden="true">.</span></span>
+        </a>
+        <p class="footer-desc" id="footer-tagline">Katalog usaha rapi, harga atur sendiri lewat Google Sheets.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Navigasi</h3>
+        <ul class="footer-links">
+          <li><a href="#contoh-karya">Contoh Karya</a></li>
+          <li><a href="#daftar-harga">Daftar Harga</a></li>
+          <li><a href="#alur-kerja">Alur Kerja</a></li>
+          <li><a href="#calc-heading">Kalkulator Balik Modal</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Kontak</h3>
+        <ul class="footer-links">
+          <li><a id="footer-email" href="mailto:halo@sajiweb.my.id">halo@sajiweb.my.id</a></li>
+          <li>
+            <a
+              id="footer-wa"
+              href="https://wa.me/6285119127163?text=Halo%20SajiWeb%2C%20saya%20ingin%20bertanya%20tentang%20pembuatan%20website%20katalog."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp Business (+62 851-1912-7163)
+            </a>
+          </li>
+          <li class="footer-coverage" id="footer-coverage">Layanan jarak jauh (online) · Indonesia</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="current-year">2026</span> SajiWeb. Hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="detail-modal" hidden>
+    <div
+      class="modal-dialog"
+      id="modal-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      tabindex="-1"
+    >
+      <div class="modal-head">
+        <div class="modal-badges">
+          <span class="modal-index" id="modal-index">01</span>
+          <span class="modal-category" id="modal-category">Kategori</span>
+          <span class="status-badge" id="modal-status" hidden></span>
+        </div>
+        <button type="button" class="btn btn-outline btn-sm" id="modal-close">Tutup</button>
+      </div>
+
+      <div class="modal-media" id="modal-media"></div>
+
+      <div class="modal-body">
+        <h2 class="modal-title" id="modal-title"></h2>
+        <p class="modal-description" id="modal-description"></p>
+        <dl class="modal-meta" id="modal-meta"></dl>
+        <div class="modal-actions" id="modal-actions"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
