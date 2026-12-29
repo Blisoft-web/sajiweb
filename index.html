@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#F5F3EF" />
+  <meta name="msapplication-TileColor" content="#F5F3EF" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+  <title>SajiWeb — Jasa Website Katalog UMKM Terhubung Google Sheets</title>
+  <meta name="description" content="SajiWeb membuat website katalog UMKM yang ringan di HP. Harga dan stok diatur sendiri lewat Google Sheets, pesan ke WhatsApp. Mulai Rp 500.000 tahun pertama." />
+  <meta name="keywords" content="SajiWeb, jasa website katalog UMKM, website katalog Google Sheets, pembuatan website one page, katalog online WhatsApp, jasa web UMKM Indonesia, website katalog murah" />
+  <meta name="author" content="SajiWeb" />
+  <meta name="publisher" content="SajiWeb" />
+  <meta name="creator" content="SajiWeb" />
+  <meta name="application-name" content="SajiWeb" />
+  <meta name="apple-mobile-web-app-title" content="SajiWeb" />
+  <meta name="language" content="Indonesian" />
+  <meta name="geo.region" content="ID" />
+  <meta name="geo.placename" content="Indonesia" />
+  <meta name="rating" content="general" />
+
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="canonical" href="https://sajiweb.my.id/" />
+  <link rel="alternate" hreflang="id-ID" href="https://sajiweb.my.id/" />
+  <link rel="alternate" hreflang="x-default" href="https://sajiweb.my.id/" />
+
+  <link rel="icon" type="image/jpeg" href="https://res.cloudinary.com/nj31ul1n/image/upload/v1798362841/92E719DA-5512-48FD-B213-5D2C2585ACC8.jpg" />
+  <link rel="shortcut icon" href="https://res.cloudinary.com/nj31ul1n/image/upload/v1798362841/92E719DA-5512-48FD-B213-5D2C2585ACC8.jpg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="https://res.cloudinary.com/nj31ul1n/image/upload/v1798362841/92E719DA-5512-48FD-B213-5D2C2585ACC8.jpg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:site_name" content="SajiWeb" />
+  <meta property="og:title" content="SajiWeb — Jasa Website Katalog UMKM Terhubung Google Sheets" />
+  <meta property="og:description" content="SajiWeb membuat website katalog UMKM yang ringan di HP. Harga dan stok diatur sendiri lewat Google Sheets, pesan ke WhatsApp. Mulai Rp 500.000 tahun pertama." />
+  <meta property="og:url" content="https://sajiweb.my.id/" />
+  <meta property="og:image" content="https://res.cloudinary.com/nj31ul1n/image/upload/v1798362841/92E719DA-5512-48FD-B213-5D2C2585ACC8.jpg" />
+  <meta property="og:image:secure_url" content="https://res.cloudinary.com/nj31ul1n/image/upload/v1798362841/92E719DA-5512-48FD-B213-5D2C2585ACC8.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:alt" content="Logo SajiWeb — Jasa Website Katalog UMKM" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:domain" content="sajiweb.my.id" />
+  <meta name="twitter:url" content="https://sajiweb.my.id/" />
+  <meta name="twitter:title" content="SajiWeb — Jasa Website Katalog UMKM Terhubung Google Sheets" />
+  <meta name="twitter:description" content="SajiWeb membuat website katalog UMKM yang ringan di HP. Harga dan stok diatur sendiri lewat Google Sheets, pesan ke WhatsApp. Mulai Rp 500.000 tahun pertama." />
+  <meta name="twitter:image" content="https://res.cloudinary.com/nj31ul1n/image/upload/v1798362841/92E719DA-5512-48FD-B213-5D2C2585ACC8.jpg" />
+  <meta name="twitter:image:alt" content="Logo SajiWeb — Jasa Website Katalog UMKM" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://res.cloudinary.com" crossorigin />
+  <link rel="preconnect" href="https://docs.google.com" crossorigin />
+
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    media="print"
+    onload="this.media='all'"
+  />
+  <noscript>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    />
+  </noscript>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://sajiweb.my.id/#organization",
+        "name": "SajiWeb",
+        "alternateName": ["sajiweb.my.id", "SajiWeb Indonesia"],
+        "url": "https://sajiweb.my.id/",
+        "description": "SajiWeb membuat website katalog UMKM yang ringan di HP. Harga dan stok diatur sendiri lewat Google Sheets, pesan ke WhatsApp. Mulai Rp 500.000 tahun pertama.",
+        "email": "halo@sajiweb.my.id",
+        "telephone": "+6285119127163",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://sajiweb.my.id/#logo",
+          "url": "https://res.cloudinary.com/nj31ul1n/image/upload/v1798362841/92E719DA-5512-48FD-B213-5D2C2585ACC8.jpg",
+          "contentUrl": "https://res.cloudinary.com/nj31ul1n/image/upload/v1798362841/92E719DA-5512-48FD-B213-5D2C2585ACC8.jpg",
+          "caption": "Logo SajiWeb"
+        },
+        "image": {
+          "@id": "https://sajiweb.my.id/#logo"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Indonesia"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+6285119127163",
+          "email": "halo@sajiweb.my.id",
+          "areaServed": "ID",
+          "availableLanguage": ["Indonesian"]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://sajiweb.my.id/#website",
+        "url": "https://sajiweb.my.id/",
+        "name": "SajiWeb",
+        "alternateName": "sajiweb.my.id",
+        "description": "Jasa pembuatan website katalog UMKM yang terhubung dengan Google Sheets dan pemesanan WhatsApp.",
+        "inLanguage": "id-ID",
+        "publisher": {
+          "@id": "https://sajiweb.my.id/#organization"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://sajiweb.my.id/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://sajiweb.my.id/"
+          }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://sajiweb.my.id/#webpage",
+        "url": "https://sajiweb.my.id/",
+        "name": "SajiWeb — Jasa Website Katalog UMKM Terhubung Google Sheets",
+        "description": "SajiWeb membuat website katalog UMKM yang ringan di HP. Harga dan stok diatur sendiri lewat Google Sheets, pesan ke WhatsApp. Mulai Rp 500.000 tahun pertama.",
+        "inLanguage": "id-ID",
+        "dateModified": "2026-12-29",
+        "isPartOf": {
+          "@id": "https://sajiweb.my.id/#website"
+        },
+        "about": {
+          "@id": "https://sajiweb.my.id/#organization"
+        },
+        "primaryImageOfPage": {
+          "@id": "https://sajiweb.my.id/#logo"
+        },
+        "breadcrumb": {
+          "@id": "https://sajiweb.my.id/#breadcrumb"
+        },
+        "mainEntity": {
+          "@id": "https://sajiweb.my.id/#layanan-utama"
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://sajiweb.my.id/#layanan-utama",
+        "name": "Layanan Website Katalog & Tambahan SajiWeb",
+        "serviceType": "Pembuatan Website Katalog UMKM",
+        "description": "Jasa pembuatan website katalog satu halaman yang terhubung ke Google Sheets pribadi, tombol pemesanan otomatis ke WhatsApp, dan pendaftaran domain tahun pertama.",
+        "provider": {
+          "@id": "https://sajiweb.my.id/#organization"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Indonesia"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Daftar Layanan SajiWeb",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "One-Page Website",
+              "price": "500000",
+              "priceCurrency": "IDR",
+              "availability": "https://schema.org/InStock",
+              "url": "https://sajiweb.my.id/#harga",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "One-Page Website",
+                "description": "Satu halaman katalog responsif yang terhubung ke Google Sheets pribadi, tombol pesan otomatis ke WhatsApp, serta pendaftaran domain tahun pertama."
+              }
+            },
+            {
+              "@type": "Offer",
+              "name": "Payment Gateway API",
+              "price": "150000",
+              "priceCurrency": "IDR",
+              "availability": "https://schema.org/InStock",
+              "url": "https://sajiweb.my.id/#layanan",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Payment Gateway API",
+                "description": "Tambahan integrasi pembayaran otomatis seperti QRIS atau virtual account pada website yang membutuhkan alur bayar langsung."
+              }
+            },
+            {
+              "@type": "Offer",
+              "name": "Basic SEO",
+              "price": "50000",
+              "priceCurrency": "IDR",
+              "availability": "https://schema.org/OutOfStock",
+              "url": "https://sajiweb.my.id/#layanan",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Basic SEO",
+                "description": "Penyiapan struktur halaman dasar, file robots.txt, sitemap.xml, dan pendaftaran awal ke Google Search Console."
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "SiteNavigationElement",
+        "name": "Layanan",
+        "url": "https://sajiweb.my.id/#layanan"
+      },
+      {
+        "@type": "SiteNavigationElement",
+        "name": "Kecocokan",
+        "url": "https://sajiweb.my.id/#cocok"
+      },
+      {
+        "@type": "SiteNavigationElement",
+        "name": "Biaya",
+        "url": "https://sajiweb.my.id/#harga"
+      },
+      {
+        "@type": "SiteNavigationElement",
+        "name": "Alur Kerja",
+        "url": "https://sajiweb.my.id/#alur"
+      },
+      {
+        "@type": "SiteNavigationElement",
+        "name": "FAQ",
+        "url": "https://sajiweb.my.id/#faq"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://sajiweb.my.id/#faqpage",
+        "inLanguage": "id-ID",
+        "isPartOf": {
+          "@id": "https://sajiweb.my.id/#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Aman nggak? Kalau sudah transfer DP 50%, terus orangnya menghilang atau hasilnya jelek gimana?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Karena itu pembayaran tidak langsung diminta lunas di depan. DP Rp 250.000 baru dibayarkan setelah isi, konsep, dan estimasi selesai kita sepakati lewat chat WhatsApp. Sebelum kamu diminta melunasi sisa Rp 250.000, kamu menerima tautan pratinjau website yang bisa dibuka dan dicoba langsung dari HP sendiri. Pelunasan baru dilakukan saat tampilan dan datanya sudah cocok."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kenapa biayanya bisa Rp 500.000? Jangan-jangan ada biaya bulanan tersembunyi di belakang?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tidak ada biaya sewa bulanan dari SajiWeb. Harganya bisa tetap ringan karena website dibangun tanpa server mahal atau sistem berat—cukup halaman web statis yang membaca data dari Google Sheets milikmu. Di luar tahun pertama, biaya wajib yang tersisa hanya perpanjangan domain tahunan (kecuali kamu sendiri nanti meminta tambah fitur baru)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Biar nggak salah paham: harga Rp 500.000 itu dapat apa saja, dan apa yang belum termasuk?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sudah termasuk: satu halaman katalog responsif untuk HP & komputer, koneksi Google Sheets, tombol pesan langsung ke WhatsApp, pendaftaran domain tahun pertama, pengaturan hosting, serta panduan edit data. Belum termasuk: jasa foto produk fisik, penulisan konten media sosial, biaya iklan berbayar, keranjang belanja multi-kurir otomatis, dan integrasi pembayaran otomatis (yang tersedia sebagai layanan tambahan terpisah)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Saya sibuk dan belum sempat bikin dokumen rapi. Ribet nggak proses kirim bahannya?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tidak perlu rapi dari awal. Cukup kirim lewat chat WhatsApp bahan yang sudah ada: nama usaha, nomor WhatsApp jualan, daftar produk beserta harganya (ketik biasa atau foto buku catatan pun boleh), dan foto barang dari galeri HP. Nanti kami yang merapikan masuk ke Google Sheets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Saya gaptek dan nggak punya laptop. Beneran bisa ubah harga dan stok sendiri dari HP?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bisa. Kamu cukup buka aplikasi Google Sheets di HP (Android atau iPhone), ubah angka harga atau status barang menjadi Tersedia / Habis, lalu simpan. Tidak ada panel admin rumit yang perlu dipelajari, dan tidak perlu menunggu admin setiap kali mau mengganti harga."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kalau suatu saat saya salah pencet atau nggak sengaja hapus baris di Google Sheets, websitenya rusak?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tidak akan rusak permanen. Google Sheets punya fitur Riwayat Versi untuk mengembalikan isi tabel seperti semula. Selain itu, baris yang kosong atau belum lengkap otomatis dilewati oleh website supaya tampilannya tetap rapi. Kalau memang bingung cara mengembalikannya, kamu tetap bisa chat untuk dibantu arahkan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kalau pembeli pesan lewat website, uangnya masuk ke mana? Ada potongan komisi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Seluruh transaksi langsung terjadi antara pembeli dan nomor WhatsApp kamu—uang masuk 100% ke rekeningmu sendiri tanpa potongan komisi per order seperti marketplace. Website ini bertugas merapikan daftar produk supaya pembeli tidak perlu bolak-balik bertanya harga dan stok."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Foto produk saya cuma jepretan HP dan belum semuanya ada. Apa nanti tampilannya jadi berantakan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tidak. Foto HP biasa tetap terlihat pantas asalkan pencahayaannya cukup jelas. Untuk produk yang belum punya foto sama sekali, website otomatis memasang penanda inisial dan nama kategori supaya tidak muncul ikon gambar pecah. Begitu fotonya siap, kamu tinggal memasukkan tautannya di spreadsheet."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kalau nanti saya ganti HP atau lupa cara editnya setelah beberapa bulan, data saya hilang nggak?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tidak hilang. File Google Sheets tersimpan di akun Google kamu sendiri, jadi selama masih masuk dengan email Google yang sama, semua data tetap aman meski ganti perangkat. Panduan ringkasnya juga dikirim lewat chat supaya gampang kamu buka ulang kapan saja."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Domain dan data produk ini nanti jadi milik siapa—milik saya atau ditahan SajiWeb?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nama domain didaftarkan sesuai nama dan kesepakatan untuk usahamu, dan seluruh daftar produk tersimpan di file Google Sheets milik akunmu sendiri. Kami tidak mengunci datamu dalam sistem sewa tertutup."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Tahun depan pasti tiba-tiba mahal nggak? Ada denda kalau saya berhenti memperpanjang?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tidak ada denda dan tidak ada kontrak mengikat. Untuk menjaga biaya tetap masuk akal, kami mengarahkan penggunaan domain .my.id karena perpanjangannya jauh lebih terjangkau dibanding ekstensi promo seperti .store, .shop, atau .online. Jika tahun kedua tidak ingin diperpanjang, alamat web berhenti aktif, tetapi seluruh data produkmu tetap utuh di Google Sheets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Punya website otomatis bikin jualan langsung ramai dan tampil paling atas di Google?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Jujur saja: tidak otomatis. Website tidak menggantikan promosi, dan tidak ada jaminan instan masuk urutan pertama Google. Manfaat nyatanya adalah membuat orang yang sudah menemukan usahamu—dari bio Instagram, TikTok, status WhatsApp, Google Maps, atau pelanggan lama—lebih cepat percaya dan langsung tahu harga tanpa ragu-ragu."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kenapa di daftar Layanan SajiWeb ada item yang tertulis “Habis” dan tombol pesannya tidak bisa diklik?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Karena setiap pengerjaan ditangani langsung sesuai kapasitas slot yang realistis. Saat satu jenis layanan sedang penuh atau ditutup sementara, tombol pemesanannya sengaja dimatikan agar tidak ada yang terlanjur memesan lalu menunggu tanpa kepastian. Kamu tetap bisa chat untuk menanyakan kapan slotnya dibuka kembali."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Berapa lama pengerjaannya, dan kalau di pratinjau ada yang kurang cocok, boleh revisi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lama pengerjaan mengikuti antrean dan kelengkapan bahan yang kamu kirim—perkiraan selesainya kita sepakati dulu di chat sebelum DP dikirim. Saat pratinjau sudah bisa dibuka di HP, kamu masih boleh meminta perbaikan tulisan, urutan item, atau detail kecil tampilan sebelum pelunasan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kalau nanti produk saya makin banyak atau butuh fitur tambahan, harus bikin ulang dari nol?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Untuk menambah produk baru tidak perlu bikin ulang maupun bayar lagi—tinggal tambah baris baru di Google Sheets. Kalau nanti usahamu butuh tambahan fitur seperti pembayaran otomatis atau halaman baru, cukup dikerjakan sebagai penambahan di atas website yang sudah jalan."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Lanjut ke isi halaman</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#atas" aria-label="SajiWeb">
+        <span class="brand-mark" data-brand-logo-wrap>
+          <img
+            class="brand-logo"
+            src="https://res.cloudinary.com/nj31ul1n/image/upload/v1798362841/92E719DA-5512-48FD-B213-5D2C2585ACC8.jpg"
+            alt="Logo SajiWeb"
+            width="36"
+            height="36"
+            decoding="async"
+            referrerpolicy="no-referrer"
+            data-brand-logo
+          />
+          <span class="brand-initials" aria-hidden="true">SW</span>
+        </span>
+        <span class="wordmark">SajiWeb<span class="wordmark-dot" aria-hidden="true">.</span></span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-panel"
+        aria-label="Buka menu"
+      >
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="nav-panel" aria-label="Navigasi utama">
+        <a class="nav-link" href="#layanan">Layanan</a>
+        <a class="nav-link" href="#harga">Biaya</a>
+        <a class="nav-link" href="#alur">Alur</a>
+        <a class="nav-link" href="#faq">FAQ</a>
+        <a
+          class="btn btn-primary nav-cta"
+          id="nav-wa"
+          href="https://wa.me/6285119127163?text=Halo%20SajiWeb%2C%20saya%20mau%20tanya%20jadwal%20pengerjaan%20website."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Chat WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <section class="hero" id="atas">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">
+            <span class="kicker-dot" aria-hidden="true"></span>
+            SajiWeb · Layanan Web &amp; Katalog UMKM
+          </p>
+          <h1 class="hero-title">Bikin katalog usaha yang rapi di HP, tanpa pusing urus teknis.</h1>
+          <p class="hero-lead">
+            Pembeli bisa langsung cek produk, harga, dan stok sebelum mengirim pesan. Kalau ada perubahan harga atau barang habis, kamu cukup ubah lewat Google Sheets langsung dari ponsel.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              class="btn btn-primary"
+              id="hero-wa"
+              href="https://wa.me/6285119127163?text=Halo%20SajiWeb%2C%20saya%20mau%20konsultasi%20soal%20pembuatan%20website%20untuk%20usaha%20saya."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Konsultasi via WhatsApp
+            </a>
+            <a class="btn btn-ghost" href="#layanan">Lihat Daftar Layanan <span aria-hidden="true">↓</span></a>
+          </div>
+
+          <dl class="hero-facts">
+            <div>
+              <dt>Paket utama</dt>
+              <dd id="hero-price">Rp 500.000 / thn ke-1</dd>
+            </div>
+            <div>
+              <dt>Pembayaran</dt>
+              <dd>DP 50% · Lunas saat aktif</dd>
+            </div>
+            <div>
+              <dt>Kelola produk</dt>
+              <dd>Mandiri di Google Sheets</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-panel" aria-label="Ringkasan layanan aktif SajiWeb">
+          <div class="hero-panel-head">
+            <h2 class="hero-panel-title">Daftar layanan aktif</h2>
+            <p class="hero-panel-sub" id="hero-status" aria-live="polite">Memuat daftar terbaru…</p>
+          </div>
+
+          <ul class="hero-service-list" id="hero-service-list">
+            <li class="hero-skeleton" aria-hidden="true"></li>
+            <li class="hero-skeleton" aria-hidden="true"></li>
+            <li class="hero-skeleton" aria-hidden="true"></li>
+          </ul>
+
+          <div class="hero-panel-foot">
+            <a class="text-link" href="#layanan">Buka rincian &amp; filter semua layanan <span aria-hidden="true">→</span></a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="services-section" id="layanan" aria-labelledby="layanan-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <h2 id="layanan-heading">Layanan SajiWeb</h2>
+            <p class="section-sub">
+              Jasa pembuatan website dan fitur tambahan yang bisa dipesan saat ini. Harga dan status slot langsung mengikuti pembaruan terbaru kami.
+            </p>
+            <p class="sync-line" id="sync-status" aria-live="polite">Mengambil daftar layanan…</p>
+          </div>
+
+          <div class="section-controls">
+            <div class="view-switch" id="view-switch" role="group" aria-label="Tampilan daftar layanan">
+              <button type="button" class="view-btn is-active" data-view="split" aria-pressed="true">Ringkas</button>
+              <button type="button" class="view-btn" data-view="rows" aria-pressed="false">Lengkap</button>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="btn-reload">Muat ulang</button>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="filter-pills" id="category-filters" role="group" aria-label="Filter kategori layanan">
+            <button type="button" class="filter-pill is-active" data-category="all" aria-pressed="true">Semua</button>
+          </div>
+
+          <div class="search-box">
+            <label class="sr-only" for="search-input">Cari layanan</label>
+            <input
+              type="search"
+              id="search-input"
+              class="search-input"
+              placeholder="Cari layanan, kategori, atau harga…"
+              autocomplete="off"
+              enterkeyhint="search"
+            />
+          </div>
+        </div>
+
+        <div class="services-shell" id="services-shell" data-view="split">
+          <div class="services-list" id="services-list" aria-live="polite">
+            <div class="skeleton-card" aria-hidden="true"></div>
+            <div class="skeleton-card" aria-hidden="true"></div>
+            <div class="skeleton-card" aria-hidden="true"></div>
+          </div>
+
+          <aside class="detail-panel" id="detail-panel" aria-label="Rincian layanan terpilih">
+            <div class="detail-skeleton" aria-hidden="true"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="fit-section" id="cocok" aria-labelledby="cocok-heading">
+      <div class="container">
+        <div class="fit-header">
+          <h2 id="cocok-heading">Cocok atau tidak untuk usahamu?</h2>
+          <p class="section-sub">Lebih baik jujur sejak awal supaya uangmu tidak salah tempat.</p>
+        </div>
+
+        <div class="fit-grid">
+          <article class="fit-card">
+            <h3>Cocok untuk kamu jika</h3>
+            <ul class="fit-list fit-list-yes">
+              <li>Jualan lewat WhatsApp (makanan PO, kopi, pakaian, kerajinan, cetak, jasa rumahan) dan capek membalas pertanyaan harga yang berulang.</li>
+              <li>Ingin punya alamat website sendiri yang gampang ditaruh di bio Instagram, TikTok, atau dikirim ke calon pembeli.</li>
+              <li>Lebih nyaman mengubah harga dan status stok lewat Google Sheets di HP daripada belajar panel admin yang rumit.</li>
+              <li>Tidak mau terikat biaya langganan aplikasi bulanan yang tetap jalan saat jualan sedang sepi.</li>
+            </ul>
+          </article>
+
+          <article class="fit-card fit-card-alt">
+            <h3>Sebaiknya cari opsi lain jika</h3>
+            <ul class="fit-list fit-list-no">
+              <li>Butuh keranjang belanja lengkap dengan hitung ongkir otomatis dari banyak ekspedisi sekaligus.</li>
+              <li>Ingin sistem kasir toko fisik (POS), manajemen gudang multi-cabang, atau akun login khusus ribuan member.</li>
+              <li>Berharap website langsung mendatangkan puluhan pembeli otomatis tanpa pernah membagikan tautannya.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing-section" id="harga" aria-labelledby="harga-heading">
+      <div class="container pricing-grid">
+        <div class="pricing-card-main">
+          <p class="mini-label">Paket utama</p>
+          <h2 id="harga-heading">One-Page Website Katalog</h2>
+
+          <div class="price-row">
+            <strong class="price-big" id="price-main">Rp 500.000</strong>
+            <span class="price-unit">/ tahun pertama</span>
+          </div>
+
+          <dl class="payment-split">
+            <div>
+              <dt>DP saat mulai pengerjaan</dt>
+              <dd id="price-dp">Rp 250.000</dd>
+            </div>
+            <div>
+              <dt>Pelunasan setelah web siap</dt>
+              <dd id="price-rest">Rp 250.000</dd>
+            </div>
+          </dl>
+
+          <ul class="include-list">
+            <li>Satu halaman katalog ringan yang nyaman dibuka dari HP Android, iPhone, maupun komputer.</li>
+            <li>Koneksi Google Sheets pribadi agar harga, foto, dan ketersediaan barang bisa diubah sendiri.</li>
+            <li>Tombol pemesanan per item yang langsung mengisi pesan WhatsApp secara otomatis.</li>
+            <li>Pendaftaran domain tahun pertama serta pengaturan hosting ringan siap pakai.</li>
+            <li>Panduan singkat cara menambah dan mengedit baris produk.</li>
+          </ul>
+
+          <div class="renewal-box">
+            <h3>Catatan biaya tahun ke-2</h3>
+            <p>
+              Mulai tahun kedua, kamu cukup membayar perpanjangan domain sesuai tarif ekstensi yang dipilih. Kami menyarankan domain <strong>.my.id</strong> karena biaya perpanjangannya lebih rendah dan stabil. Ekstensi promo seperti <strong>.store</strong>, <strong>.shop</strong>, atau <strong>.online</strong> sering kali murah di tahun pertama tetapi melonjak jauh saat diperpanjang. Sebelum domain dibeli, kita pastikan dulu opsi yang paling aman untuk anggaranmu.
+            </p>
+          </div>
+        </div>
+
+        <div class="calc-card" aria-labelledby="calc-heading">
+          <p class="mini-label">Simulasi sederhana</p>
+          <h3 id="calc-heading">Hitung kasar balik modal</h3>
+          <p class="calc-desc">Isi perkiraan laba bersih dari satu order untuk melihat berapa transaksi yang dibutuhkan dalam setahun untuk menutup biaya pembuatan.</p>
+
+          <label class="calc-label" for="profit-input">Laba bersih per order (Rp)</label>
+          <div class="calc-input-group">
+            <span class="calc-currency" aria-hidden="true">Rp</span>
+            <input
+              type="number"
+              id="profit-input"
+              class="calc-input"
+              inputmode="numeric"
+              min="1000"
+              step="5000"
+              value="50000"
+              aria-describedby="calc-output"
+            />
+          </div>
+
+          <div class="preset-strip" id="preset-buttons" role="group" aria-label="Pilihan cepat laba bersih">
+            <button type="button" class="preset-btn" data-preset="25000" aria-pressed="false">25 rb</button>
+            <button type="button" class="preset-btn is-active" data-preset="50000" aria-pressed="true">50 rb</button>
+            <button type="button" class="preset-btn" data-preset="100000" aria-pressed="false">100 rb</button>
+            <button type="button" class="preset-btn" data-preset="250000" aria-pressed="false">250 rb</button>
+          </div>
+
+          <div class="calc-output" id="calc-output" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="workflow-section" id="alur" aria-labelledby="alur-heading">
+      <div class="container">
+        <div class="workflow-head">
+          <h2 id="alur-heading">Cara kerja dari chat sampai tayang</h2>
+          <p class="section-sub">Tidak perlu rapat berjam-jam. Semua bisa diselesaikan santai lewat WhatsApp.</p>
+        </div>
+
+        <ol class="workflow-grid">
+          <li class="workflow-step">
+            <span class="step-badge">01</span>
+            <h3>Kirim bahan &amp; kunci slot</h3>
+            <p>Kirim nama usaha, daftar produk dan harga, foto yang sudah ada, serta nomor WhatsApp aktif. Setelah kesepakatan cocok, DP Rp 250.000 mengunci jadwal pengerjaan.</p>
+          </li>
+          <li class="workflow-step">
+            <span class="step-badge">02</span>
+            <h3>Penyusunan &amp; cek di HP</h3>
+            <p>Halaman website dan Google Sheets disusun lalu dikirim sebagai tautan pratinjau. Kamu bisa mencoba langsung dari HP dan meminta perbaikan sebelum dilunasi.</p>
+          </li>
+          <li class="workflow-step">
+            <span class="step-badge">03</span>
+            <h3>Pelunasan &amp; serah terima</h3>
+            <p>Setelah tampilan dan data sudah pas, lunasi sisa Rp 250.000. Domain resmi diaktifkan, panduan edit dikirim, dan akses spreadsheet diserahkan penuh ke akunmu.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faq" aria-labelledby="faq-heading">
+      <div class="container faq-layout">
+        <div class="faq-sidebar">
+          <h2 id="faq-heading">Pertanyaan yang sering muncul di hati</h2>
+          <p class="section-sub">
+            Daftar pertanyaan yang biasanya membuat orang ragu sebelum memesan—dijawab jujur apa adanya tanpa janji berlebihan.
+          </p>
+          <a
+            class="btn btn-outline faq-wa-btn"
+            id="faq-wa"
+            href="https://wa.me/6285119127163?text=Halo%20SajiWeb%2C%20saya%20masih%20punya%20pertanyaan%20sebelum%20memesan."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Tanya langsung di WhatsApp
+          </a>
+        </div>
+
+        <div class="faq-groups">
+          <div class="faq-group">
+            <h3 class="faq-group-title">Sebelum transfer DP &amp; soal uang</h3>
+
+            <details class="faq-item">
+              <summary class="faq-q">
+                <span>Aman nggak? Kalau sudah transfer DP 50%, terus orangnya menghilang atau hasilnya jelek gimana?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-a">
+                <p>Karena itu pembayaran tidak langsung diminta lunas di depan. DP Rp 250.000 baru dibayarkan setelah isi, konsep, dan estimasi selesai kita sepakati lewat chat WhatsApp. Sebelum kamu diminta melunasi sisa Rp 250.000, kamu menerima tautan pratinjau website yang bisa dibuka dan dicoba langsung dari HP sendiri. Pelunasan baru dilakukan saat tampilan dan datanya sudah cocok.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-q">
+                <span>Kenapa biayanya bisa Rp 500.000? Jangan-jangan ada biaya bulanan tersembunyi di belakang?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-a">
+                <p>Tidak ada biaya sewa bulanan dari SajiWeb. Harganya bisa tetap ringan karena website dibangun tanpa server mahal atau sistem berat—cukup halaman web statis yang membaca data dari Google Sheets milikmu. Di luar tahun pertama, biaya wajib yang tersisa hanya perpanjangan domain tahunan (kecuali kamu sendiri nanti meminta tambah fitur baru).</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-q">
+                <span>Biar nggak salah paham: harga Rp 500.000 itu dapat apa saja, dan apa yang belum termasuk?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-a">
+                <p><strong>Sudah termasuk:</strong> satu halaman katalog responsif untuk HP &amp; komputer, koneksi Google Sheets, tombol pesan langsung ke WhatsApp, pendaftaran domain tahun pertama, pengaturan hosting, serta panduan edit data.</p>
+                <p><strong>Belum termasuk:</strong> jasa foto produk fisik, penulisan konten media sosial, biaya iklan berbayar, keranjang belanja multi-kurir otomatis, dan integrasi pembayaran otomatis (yang tersedia sebagai layanan tambahan terpisah).</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-q">
+                <span>Saya sibuk dan belum sempat bikin dokumen rapi. Ribet nggak proses kirim bahannya?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-a">
+                <p>Tidak perlu rapi dari awal. Cukup kirim lewat chat WhatsApp bahan yang sudah ada: nama usaha, nomor WhatsApp jualan, daftar produk beserta harganya (ketik biasa atau foto buku catatan pun boleh), dan foto barang dari galeri HP. Nanti kami yang merapikan masuk ke Google Sheets.</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="faq-group">
+            <h3 class="faq-group-title">Soal gaptek, edit harian &amp; transaksi</h3>
+
+            <details class="faq-item">
+              <summary class="faq-q">
+                <span>Saya gaptek dan nggak punya laptop. Beneran bisa ubah harga dan stok sendiri dari HP?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-a">
+                <p>Bisa. Kamu cukup buka aplikasi Google Sheets di HP (Android atau iPhone), ubah angka harga atau status barang menjadi <em>Tersedia</em> / <em>Habis</em>, lalu simpan. Tidak ada panel admin rumit yang perlu dipelajari, dan tidak perlu menunggu admin setiap kali mau mengganti harga.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-q">
+                <span>Kalau suatu saat saya salah pencet atau nggak sengaja hapus baris di Google Sheets, websitenya rusak?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-a">
+                <p>Tidak akan rusak permanen. Google Sheets punya fitur <em>Riwayat Versi</em> untuk mengembalikan isi tabel seperti semula. Selain itu, baris yang kosong atau belum lengkap otomatis dilewati oleh website supaya tampilannya tetap rapi. Kalau memang bingung cara mengembalikannya, kamu tetap bisa chat untuk dibantu arahkan.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-q">
+                <span>Kalau pembeli pesan lewat website, uangnya masuk ke mana? Ada potongan komisi?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-a">
+                <p>Seluruh transaksi langsung terjadi antara pembeli dan nomor WhatsApp kamu—uang masuk 100% ke rekeningmu sendiri tanpa potongan komisi per order seperti marketplace. Website ini bertugas merapikan daftar produk supaya pembeli tidak perlu bolak-balik bertanya harga dan stok.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-q">
+                <span>Foto produk saya cuma jepretan HP dan belum semuanya ada. Apa nanti tampilannya jadi berantakan?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-a">
+                <p>Tidak. Foto HP biasa tetap terlihat pantas asalkan pencahayaannya cukup jelas. Untuk produk yang belum punya foto sama sekali, website otomatis memasang penanda inisial dan nama kategori supaya tidak muncul ikon gambar pecah. Begitu fotonya siap, kamu tinggal memasukkan tautannya di spreadsheet.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-q">
+                <span>Kalau nanti saya ganti HP atau lupa cara editnya setelah beberapa bulan, data saya hilang nggak?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-a">
+                <p>Tidak hilang. File Google Sheets tersimpan di akun Google kamu sendiri, jadi selama masih masuk dengan email Google yang sama, semua data tetap aman meski ganti perangkat. Panduan ringkasnya juga dikirim lewat chat supaya gampang kamu buka ulang kapan saja.</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="faq-group">
+            <h3 class="faq-group-title">Kepemilikan, tahun ke-2 &amp; ekspektasi jualan</h3>
+
+            <details class="faq-item">
+              <summary class="faq-q">
+                <span>Domain dan data produk ini nanti jadi milik siapa—milik saya atau ditahan SajiWeb?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-a">
+                <p>Nama domain didaftarkan sesuai nama dan kesepakatan untuk usahamu, dan seluruh daftar produk tersimpan di file Google Sheets milik akunmu sendiri. Kami tidak mengunci datamu dalam sistem sewa tertutup.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-q">
+                <span>Tahun depan pasti tiba-tiba mahal nggak? Ada denda kalau saya berhenti memperpanjang?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-a">
+                <p>Tidak ada denda dan tidak ada kontrak mengikat. Untuk menjaga biaya tetap masuk akal, kami mengarahkan penggunaan domain <strong>.my.id</strong> karena perpanjangannya jauh lebih terjangkau dibanding ekstensi promo seperti <strong>.store</strong>, <strong>.shop</strong>, atau <strong>.online</strong>. Jika tahun kedua tidak ingin diperpanjang, alamat web berhenti aktif, tetapi seluruh data produkmu tetap utuh di Google Sheets.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-q">
+                <span>Punya website otomatis bikin jualan langsung ramai dan tampil paling atas di Google?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-a">
+                <p>Jujur saja: tidak otomatis. Website tidak menggantikan promosi, dan tidak ada jaminan instan masuk urutan pertama Google. Manfaat nyatanya adalah membuat orang yang sudah menemukan usahamu—dari bio Instagram, TikTok, status WhatsApp, Google Maps, atau pelanggan lama—lebih cepat percaya dan langsung tahu harga tanpa ragu-ragu.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-q">
+                <span>Kenapa di daftar Layanan SajiWeb ada item yang tertulis “Habis” dan tombol pesannya tidak bisa diklik?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-a">
+                <p>Karena setiap pengerjaan ditangani langsung sesuai kapasitas slot yang realistis. Saat satu jenis layanan sedang penuh atau ditutup sementara, tombol pemesanannya sengaja dimatikan agar tidak ada yang terlanjur memesan lalu menunggu tanpa kepastian. Kamu tetap bisa chat untuk menanyakan kapan slotnya dibuka kembali.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-q">
+                <span>Berapa lama pengerjaannya, dan kalau di pratinjau ada yang kurang cocok, boleh revisi?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-a">
+                <p>Lama pengerjaan mengikuti antrean dan kelengkapan bahan yang kamu kirim—perkiraan selesainya kita sepakati dulu di chat sebelum DP dikirim. Saat pratinjau sudah bisa dibuka di HP, kamu masih boleh meminta perbaikan tulisan, urutan item, atau detail kecil tampilan sebelum pelunasan.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-q">
+                <span>Kalau nanti produk saya makin banyak atau butuh fitur tambahan, harus bikin ulang dari nol?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-a">
+                <p>Untuk menambah produk baru tidak perlu bikin ulang maupun bayar lagi—tinggal tambah baris baru di Google Sheets. Kalau nanti usahamu butuh tambahan fitur seperti pembayaran otomatis atau halaman baru, cukup dikerjakan sebagai penambahan di atas website yang sudah jalan.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-section" aria-labelledby="closing-heading">
+      <div class="container closing-inner">
+        <div class="closing-copy">
+          <h2 id="closing-heading">Belum yakin perlu mulai dari layanan yang mana?</h2>
+          <p>Ceritakan singkat usahamu dan kira-kira berapa produk yang dijual. Tidak wajib langsung pesan—ngobrol dulu saja di WhatsApp.</p>
+        </div>
+
+        <div class="closing-actions">
+          <a
+            class="btn btn-primary"
+            id="close-wa"
+            href="https://wa.me/6285119127163?text=Halo%20SajiWeb%2C%20saya%20mau%20diskusi%20dulu%20layanan%20mana%20yang%20cocok%20untuk%20usaha%20saya."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Chat via WhatsApp
+          </a>
+          <a class="text-link" id="close-email" href="mailto:halo@sajiweb.my.id">halo@sajiweb.my.id</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-dark" href="#atas" aria-label="SajiWeb">
+          <span class="brand-mark brand-mark-dark" data-brand-logo-wrap>
+            <img
+              class="brand-logo"
+              src="https://res.cloudinary.com/nj31ul1n/image/upload/v1798362841/92E719DA-5512-48FD-B213-5D2C2585ACC8.jpg"
+              alt="Logo SajiWeb"
+              width="36"
+              height="36"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+              data-brand-logo
+            />
+            <span class="brand-initials" aria-hidden="true">SW</span>
+          </span>
+          <span class="wordmark wordmark-light">SajiWeb<span class="wordmark-dot-light" aria-hidden="true">.</span></span>
+        </a>
+        <p class="footer-coverage" id="footer-coverage">Layanan jarak jauh (online) · Indonesia</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Navigasi bawah">
+        <a href="#layanan">Layanan</a>
+        <a href="#cocok">Kecocokan</a>
+        <a href="#harga">Biaya</a>
+        <a href="#alur">Alur</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="footer-contact">
+        <a id="footer-email" href="mailto:halo@sajiweb.my.id">halo@sajiweb.my.id</a>
+        <a
+          id="footer-wa"
+          href="https://wa.me/6285119127163?text=Halo%20SajiWeb%2C%20saya%20mau%20tanya%20soal%20layanan%20website."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          +62 851-1912-7163
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="current-year">2026</span> SajiWeb</p>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="detail-modal" hidden>
+    <div
+      class="modal-dialog"
+      id="modal-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      tabindex="-1"
+    >
+      <div class="modal-top">
+        <div class="modal-badges">
+          <span class="modal-index" id="modal-index">01</span>
+          <span class="modal-category" id="modal-category">Kategori</span>
+          <span class="status-tag" id="modal-status" hidden></span>
+        </div>
+        <button type="button" class="btn btn-outline btn-sm" id="modal-close">Tutup</button>
+      </div>
+
+      <div class="modal-media" id="modal-media"></div>
+
+      <div class="modal-content">
+        <h2 class="modal-title" id="modal-title"></h2>
+        <p class="modal-desc" id="modal-description"></p>
+        <dl class="spec-grid" id="modal-meta"></dl>
+        <p class="unavail-note" id="modal-unavail-note" hidden>Layanan ini sedang tidak menerima pesanan baru.</p>
+        <div class="modal-actions" id="modal-actions"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
